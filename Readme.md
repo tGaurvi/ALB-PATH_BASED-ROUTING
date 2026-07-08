@@ -57,7 +57,7 @@ Each EC2 instance runs an NGINX web server configured via EC2 User Data and serv
 | URL Path | Target Group | Backend Server |
 |----------|--------------|----------------|
 | `/` | Target Group A | Home Page |
-| `/images` | Target Group B | Images Page |
+| `/registration` | Target Group B | Registration Page |
 | `/about` | Target Group C | About Page |
 
 ---
@@ -107,7 +107,7 @@ http://<ALB-DNS>/images
 
 Displays:
 
-- Images Page
+- Registration Page
 - Hostname
 - Private IP
 - Public IP
